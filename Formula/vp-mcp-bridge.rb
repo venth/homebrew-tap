@@ -1,36 +1,36 @@
 class VpMcpBridge < Formula
   desc "Local MCP and loopback REST bridge for Visual Paradigm Desktop 18.1+"
   homepage "https://github.com/venth/vp-mcp-bridge"
-  version "0.4.0"
+  version "0.4.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/venth/vp-mcp-bridge/releases/download/v0.4.0/vp-mcp-bridge_0.4.0_darwin_arm64.tar.gz"
-      sha256 "41f2a47023808fe613a7ac5945157816325bca5d929695c89a95b58ca5cdccb1"
+      url "https://github.com/venth/vp-mcp-bridge/releases/download/v0.4.1/vp-mcp-bridge_0.4.1_darwin_arm64.tar.gz"
+      sha256 "ec3b594cfef772757b6b0ab781a23c40bfcd332cc04eb6abe0c6bceee416f4e0"
     end
 
     on_intel do
-      url "https://github.com/venth/vp-mcp-bridge/releases/download/v0.4.0/vp-mcp-bridge_0.4.0_darwin_amd64.tar.gz"
-      sha256 "272dd74da6d053d75c3faa2f835bb87c2b79b67c9b6547cdacb059297e4c8137"
+      url "https://github.com/venth/vp-mcp-bridge/releases/download/v0.4.1/vp-mcp-bridge_0.4.1_darwin_amd64.tar.gz"
+      sha256 "648659d1a4637def199fa673fab821435cfafae3d19eb7f14b997d4d6539d436"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/venth/vp-mcp-bridge/releases/download/v0.4.0/vp-mcp-bridge_0.4.0_linux_arm64.tar.gz"
-      sha256 "42056052d8a75ba7403cfaa2b69dac6f81383c56d1ef319a431482b04105d150"
+      url "https://github.com/venth/vp-mcp-bridge/releases/download/v0.4.1/vp-mcp-bridge_0.4.1_linux_arm64.tar.gz"
+      sha256 "053ff470a73ae749f1377a0400d0869c4c248bfaef1a14d0022c3142cb90dbdb"
     end
 
     on_intel do
-      url "https://github.com/venth/vp-mcp-bridge/releases/download/v0.4.0/vp-mcp-bridge_0.4.0_linux_amd64.tar.gz"
-      sha256 "208a00ca34abe1e4883fbc15e2c3a7cf33ba1474eb40bc28d8436c7417f06a5f"
+      url "https://github.com/venth/vp-mcp-bridge/releases/download/v0.4.1/vp-mcp-bridge_0.4.1_linux_amd64.tar.gz"
+      sha256 "cdc28caaea0a18b1def42df915468dc59b8b84ab64ba1abd1d7b562962dfafa5"
     end
   end
 
   resource "plugin" do
-    url "https://github.com/venth/vp-mcp-bridge/releases/download/v0.4.0/vp-mcp-bridge-plugin-0.4.0.tar.gz"
-    sha256 "4818eb35a43edbb7b8ac43cc81a9ea843f7d895c97feb93a6ddef6cbc06bc88c"
+    url "https://github.com/venth/vp-mcp-bridge/releases/download/v0.4.1/vp-mcp-bridge-plugin-0.4.1.tar.gz"
+    sha256 "da19cd94982ed661f09e3287d528aca131efa0fb50d3c004b09faf38871f67bd"
   end
 
   def install
